@@ -1,3 +1,4 @@
+tg://webproxy?server=w1.pl.hiesen-proxy.ru&secret=0fbe5be31bc0d5616f6a6af80532bdf9
 tg://proxy?server=45.15.168.132&port=443&secret=eeb93d36658e5f3e191a4ba13744e2ffb06d2e6265626f6f2e7275
 https://t.me/proxy?server=n7dd477.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70
 tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275
