@@ -1,3 +1,4 @@
+https://t.me/proxy?server=pub.ultra-fast.cc&port=443&secret=ee0e8e16424017d06827b12790a7ae850f7075622e756c7472612d666173742e6363
 tg://webproxy?server=vale86.oops.wtf&secret=9fc8d7d1aeee614bd5fa3b760da44dd3
 tg://webproxy?server=web.ddproxy.xyz&secret=ddf883333bb24532c38bc99fabde8084f6
 https://t.me/proxy?server=static.b-telega.shop&port=443&secret=eec9f4da3fdfbfccdb13cd63d487b4804273746f72652e737465616d706f77657265642e636f6d
