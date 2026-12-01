@@ -1,3 +1,5 @@
+tg://proxy?server=mts-mtp.ru&port=443&secret=eeb90e92087b57658d5c4ec42ad31d63a56d74732d6d74702e7275
+https://t.me/proxy?server=nc9ad6b.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70
 https://t.me/proxy?server=pub.ultra-fast.cc&port=443&secret=ee0e8e16424017d06827b12790a7ae850f7075622e756c7472612d666173742e6363
 tg://webproxy?server=vale86.oops.wtf&secret=9fc8d7d1aeee614bd5fa3b760da44dd3
 tg://webproxy?server=web.ddproxy.xyz&secret=ddf883333bb24532c38bc99fabde8084f6
