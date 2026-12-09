@@ -1,5 +1,5 @@
-tg://webproxy?server=web.ddproxy.xyz&secret=ddf883333bb24532c38bc99fabde8084f6
 tg://proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574
+tg://webproxy?server=web.ddproxy.xyz&secret=ddf883333bb24532c38bc99fabde8084f6
 tg://webproxy?server=node1.is-node.online%2Fwebconf&secret=cN1M_OwkCH5_7P1DuLKCZF06
 https://t.me/proxy?server=pub.ultra-fast.cc&port=443&secret=ee555dbd6a9a9a3bdd8b8f4cb4cfa5c4ee7075622e756c7472612d666173742e6363
 https://t.me/proxy?server=n5deb59.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70
