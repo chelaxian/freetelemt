@@ -1,3 +1,4 @@
+tg://proxy?server=85.198.70.222&port=443&secret=eea339ca5cc76d3f7946a1356a63f0947d6d2e6265626f6f2e7275
 tg://proxy?server=best.proxies.baby&port=443&secret=eef51b5a3dd329c0e6057f1944000cf6af7777772e676f6f676c652e636f6d
 tg://proxy?server=spruceaurora.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a17370727563656175726f72612e7061706572746561706f742e636f6d
 tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275
