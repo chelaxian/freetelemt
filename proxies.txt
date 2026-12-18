@@ -1,3 +1,4 @@
+https://t.me/proxy?server=edge.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665
 tg://proxy?server=nemax.streambaza.store&port=443&secret=ee09c69df396918fa5aab07ca9022f21966e656d61782e73747265616d62617a612e73746f7265
 https://t.me/proxy?server=naee566.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70
 https://t.me/proxy?server=tg.veter-vpn.click&port=443&secret=83e8079788d28caf7f76b88e295ba451
