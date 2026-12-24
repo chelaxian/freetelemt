@@ -1,5 +1,5 @@
-https://t.me/proxy?server=n869bad.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70
 tg://proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574
+https://t.me/proxy?server=n869bad.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70
 tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275
 https://t.me/proxy?server=zenith.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d
 https://t.me/proxy?server=pub.ultra-fast.cc&port=443&secret=eed7e0bddc2e72db9d42622d0998f1b3bf7075622e756c7472612d666173742e6363
@@ -25,6 +25,7 @@ https://t.me/proxy?server=n4e20cd.lumenpost.top&port=443&secret=ee64d43c980c08b8
 tg://proxy?server=ember.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94656d6265722e7061706572746561706f742e636f6d
 tg://proxy?server=ultra.paperteapot.com&port=8443&secret=eed09fb30e9ba945e3eb272875413c8c94756c7472612e7061706572746561706f742e636f6d
 https://t.me/proxy?server=n739180.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70
+tg://webproxy?server=node1.is-node.online%2Fwebconf&secret=cN1M_OwkCH5_7P1DuLKCZF06
 tg://webproxy?server=api.surfweb.biz%2F7fbc593daa45&secret=cN3I4-lXJVcEr32VHASsAs-x
 tg://proxy?server=n25dfae.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70
 https://t.me/proxy?server=fast.mtp.mom&port=443&secret=ee3f8a91c2d7e04b6a9f12c5e8370bd4aa786170692e6f7a6f6e2e7275
