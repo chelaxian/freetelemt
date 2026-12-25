@@ -1,3 +1,4 @@
+tg://proxy?server=yosta.roxa.org&port=443&secret=eef8b5786911b10213c7b4038630d89d8b796f7374612e726f78612e6f7267
 https://t.me/proxy?server=seal.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d
 https://t.me/proxy?server=pub.ultra-fast.cc&port=443&secret=ee90627e8ddeae3d6522f4d2ae3e3311e87075622e756c7472612d666173742e6363
 https://t.me/proxy?server=n869bad.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70
