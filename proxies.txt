@@ -1,3 +1,4 @@
+tg://proxy?server=yosta.roxa.org&port=443&secret=eef8b5786911b10213c7b4038630d89d8b796f7374612e726f78612e6f7267
 https://t.me/proxy?server=pub.ultra-fast.cc&port=443&secret=eeb51bf7f233c72a7689a761807971261d7075622e756c7472612d666173742e6363
 https://t.me/webproxy?server=web3test.ddproxy.xyz&secret=ddea2428ccece19a5f6bc30c49d2322d86
 https://t.me/webproxy?server=pv-tg.1473254.link&secret=b679714c608258d05695c9f11590986a
