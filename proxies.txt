@@ -1,3 +1,4 @@
+https://t.me/webproxy?server=pv-tg.1473254.link&secret=b679714c608258d05695c9f11590986a
 https://t.me/proxy?server=ne4b057.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70
 tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275
 tg://proxy?server=best.proxies.baby&port=8443&secret=eef51b5a3dd329c0e6057f1944000cf6af626573742e70726f786965732e62616279
